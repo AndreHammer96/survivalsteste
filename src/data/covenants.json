@@ -1,0 +1,12 @@
+[
+{"id":"lotado","icon":"🏟️","level":1,"reward":1.2,"fx":{"count":1.4},"name":["Estádio lotado","Packed stadium"],"text":["Mais inimigos","More enemies"]},
+{"id":"reduzido","icon":"📏","level":1,"reward":1.15,"fx":{"inset":600},"name":["Campo reduzido","Small pitch"],"text":["Área jogável menor","Smaller play area"]},
+{"id":"pesado","icon":"👊","level":1,"reward":1.25,"fx":{"damage":1.4},"name":["Jogo pesado","Rough play"],"text":["Inimigos batem mais","Enemies hit harder"]},
+{"id":"velozes","icon":"💨","level":1,"reward":1.2,"fx":{"speed":1.3},"name":["Adversários velozes","Fast rivals"],"text":["Inimigos mais rápidos","Faster enemies"]},
+{"id":"extra","icon":"⏱️","level":1,"reward":1.3,"fx":{"duration":1.5},"wins":1,"name":["Tempo extra","Extra time"],"text":["Etapas 50% mais longas","Stages last 50% longer"]},
+{"id":"semsubs","icon":"🚑","level":2,"reward":1.4,"fx":{"noHeal":true},"wins":1,"name":["Sem substituições","No subs"],"text":["Sem recuperação de vida","No healing"]},
+{"id":"raiz","icon":"🧱","level":2,"reward":1.5,"fx":{"noMeta":true},"wins":1,"name":["Futebol raiz","Old school"],"text":["Sem melhorias permanentes","No permanent upgrades"]},
+{"id":"reservas","icon":"🪑","level":2,"reward":1.3,"fx":{"cards":2},"wins":2,"name":["Sem reservas","Empty bench"],"text":["Só 2 cartas por nível","Only 2 cards per level"]},
+{"id":"morte","icon":"☠️","level":3,"reward":2,"fx":{"hp":1.5,"damage":1.6,"speed":1.15},"wins":3,"name":["Morte súbita","Sudden death"],"text":["Tudo muito mais difícil","Everything much harder"]},
+{"id":"chefes","icon":"👹","level":3,"reward":1.6,"fx":{"extraBoss":90},"wins":2,"name":["Chefes extras","Extra bosses"],"text":["Um gigante a cada 90s","A giant every 90s"]}
+]

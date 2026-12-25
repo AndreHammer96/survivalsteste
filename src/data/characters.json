@@ -1,0 +1,197 @@
+{
+ "padrao": {
+  "speed": 230,
+  "walkFactor": 0.45,
+  "radius": 20,
+  "hp": 100,
+  "damage": 10,
+  "lives": 5,
+  "regen": 0,
+  "heartChance": 0.005,
+  "reduce": 0,
+  "kickBonus": 0,
+  "startSkill": "chute",
+  "pickup": 90,
+  "crit": 0.05,
+  "critDamage": 1.5,
+  "dodge": 0,
+  "xpGain": 0.1,
+  "area": 0,
+  "luck": 0,
+  "attack": {
+   "cooldown": 0.7,
+   "speed": 620,
+   "range": 420,
+   "count": 1
+  },
+  "name": "Zeca Canela",
+  "role": "Jogador equilibrado",
+  "price": 0,
+  "colors": {
+   "shirt": "#ffd23f",
+   "shorts": "#1f4fbf",
+   "skin": "#c98559",
+   "hair": "#2b1608"
+  },
+  "passive": [
+   "Craque: +10% de XP",
+   "Playmaker: +10% XP"
+  ]
+ },
+ "atacante": {
+  "speed": 230,
+  "walkFactor": 0.45,
+  "radius": 20,
+  "hp": 90,
+  "damage": 10,
+  "lives": 5,
+  "regen": 0,
+  "heartChance": 0.005,
+  "reduce": 0,
+  "kickBonus": 0.35,
+  "startSkill": "bomba",
+  "pickup": 90,
+  "crit": 0.2,
+  "critDamage": 1.5,
+  "dodge": 0,
+  "xpGain": 0,
+  "area": 0,
+  "luck": 0,
+  "attack": {
+   "cooldown": 0.7,
+   "speed": 620,
+   "range": 420,
+   "count": 1
+  },
+  "name": "Nina Foguete",
+  "role": "Atacante: +35% de dano com bolas",
+  "price": 80,
+  "colors": {
+   "shirt": "#e63946",
+   "shorts": "#fff",
+   "skin": "#8d5524",
+   "hair": "#111"
+  },
+  "passive": [
+   "Matadora: +15% de crítico",
+   "Finisher: +15% crit"
+  ]
+ },
+ "zagueiro": {
+  "speed": 205,
+  "walkFactor": 0.45,
+  "radius": 20,
+  "hp": 150,
+  "damage": 10,
+  "lives": 5,
+  "regen": 0,
+  "heartChance": 0.005,
+  "reduce": 0.15,
+  "kickBonus": 0,
+  "startSkill": "corpo",
+  "pickup": 90,
+  "crit": 0.05,
+  "critDamage": 1.5,
+  "dodge": 0,
+  "xpGain": 0,
+  "area": 0,
+  "luck": 0,
+  "attack": {
+   "cooldown": 0.7,
+   "speed": 620,
+   "range": 420,
+   "count": 1
+  },
+  "name": "Tonhão Muralha",
+  "role": "Zagueiro: mais vida e 15% menos dano sofrido",
+  "price": 120,
+  "colors": {
+   "shirt": "#2a9d4b",
+   "shorts": "#111",
+   "skin": "#e0a878",
+   "hair": "#a0522d"
+  },
+  "passive": [
+   "Muralha: -15% de dano sofrido",
+   "Wall: -15% damage taken"
+  ]
+ },
+ "meia": {
+  "speed": 253,
+  "walkFactor": 0.45,
+  "radius": 20,
+  "hp": 100,
+  "damage": 10,
+  "lives": 5,
+  "regen": 0,
+  "heartChance": 0.005,
+  "reduce": 0,
+  "kickBonus": 0,
+  "startSkill": "drible",
+  "pickup": 90,
+  "crit": 0.05,
+  "critDamage": 1.5,
+  "dodge": 0,
+  "xpGain": 0,
+  "area": 0,
+  "luck": 0,
+  "attack": {
+   "cooldown": 0.595,
+   "speed": 620,
+   "range": 420,
+   "count": 1
+  },
+  "name": "Lia Maestrina",
+  "role": "Meia: recargas 15% menores",
+  "price": 150,
+  "colors": {
+   "shirt": "#35c4ff",
+   "shorts": "#14213d",
+   "skin": "#f1c27d",
+   "hair": "#6a1b9a"
+  },
+  "passive": [
+   "Motorzinho: +10% de velocidade",
+   "Engine: +10% speed"
+  ]
+ },
+ "goleiro": {
+  "speed": 230,
+  "walkFactor": 0.45,
+  "radius": 20,
+  "hp": 120,
+  "damage": 10,
+  "lives": 5,
+  "regen": 0.5,
+  "heartChance": 0.005,
+  "reduce": 0,
+  "kickBonus": 0,
+  "startSkill": "reposicao",
+  "pickup": 90,
+  "crit": 0.05,
+  "critDamage": 1.5,
+  "dodge": 0,
+  "xpGain": 0,
+  "area": 0,
+  "luck": 0,
+  "attack": {
+   "cooldown": 0.7,
+   "speed": 620,
+   "range": 420,
+   "count": 1
+  },
+  "name": "Paulão Luvas",
+  "role": "Goleiro: mais vida e reposição precisa",
+  "price": 200,
+  "colors": {
+   "shirt": "#ff7a1a",
+   "shorts": "#222",
+   "skin": "#8d5524",
+   "hair": "#111"
+  },
+  "passive": [
+   "Mãos seguras: regenera 0,5 HP/s",
+   "Safe hands: regen 0.5 HP/s"
+  ]
+ }
+}

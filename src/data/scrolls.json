@@ -1,0 +1,12 @@
+[
+{"id":"vampiro","icon":"🧛","values":[3,5,8,12],"name":["Chute vampírico","Vampire kick"],"text":["Recupera {v} HP a cada 10 derrotados","Heal {v} HP every 10 kills"]},
+{"id":"explosiva","icon":"💣","needs":"bomb","percent":true,"values":[0.2,0.3,0.5,0.7],"name":["Bola explosiva","Explosive ball"],"text":["+{v}% de raio nas explosões","+{v}% blast radius"]},
+{"id":"folego","icon":"🫁","values":[10,20,35,50],"name":["Fôlego extra","Second wind"],"text":["Recupera {v} HP ao subir de nível","Heal {v} HP on level up"]},
+{"id":"artilheiro","icon":"🥇","percent":true,"values":[0.01,0.02,0.03,0.04],"name":["Artilheiro","Top scorer"],"text":["+{v}% de dano a cada 25 derrotados (máx. 50%)","+{v}% damage every 25 kills (max 50%)"]},
+{"id":"sorte","icon":"🍀","percent":true,"values":[0.2,0.35,0.6,1],"name":["Sorte grande","Jackpot"],"text":["+{v}% de sorte nas raridades","+{v}% rarity luck"]},
+{"id":"magnetica","icon":"🧲","values":[200,250,300,360],"name":["Bola magnética","Magnet ball"],"text":["Puxa e fere inimigos num raio de {v}","Pulls and hurts enemies within {v}"]},
+{"id":"ultima","icon":"🚨","percent":true,"values":[0.25,0.35,0.5,0.7],"name":["Última chance","Last chance"],"text":["+{v}% de dano com pouca vida","+{v}% damage on low health"]},
+{"id":"torcida","icon":"📣","percent":true,"values":[0.05,0.08,0.12,0.16],"name":["Torcida","The crowd"],"text":["+{v}% de dano por objetivo concluído","+{v}% damage per objective completed"]},
+{"id":"ouro","icon":"👑","percent":true,"values":[0.2,0.3,0.45,0.65],"name":["Gol de ouro","Golden goal"],"text":["+{v}% de dano contra chefões","+{v}% damage against bosses"]},
+{"id":"veloz","icon":"💨","percent":true,"values":[0.2,0.3,0.45,0.6],"name":["Super velocidade","Super speed"],"text":["+{v}% de velocidade por 6s a cada 20s","+{v}% speed for 6s every 20s"]}
+]

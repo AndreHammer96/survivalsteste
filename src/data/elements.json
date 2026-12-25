@@ -1,0 +1,7 @@
+{"levels":[5,10],"list":[
+ {"id":"fire","icon":"🔥","color":"#ff6a1f","name":["Fogo","Fire"],"text":["Queimadura","Burn"],"effects":{"burn":5}},
+ {"id":"electric","icon":"⚡","color":"#ffe135","name":["Elétrico","Electric"],"text":["Descarga em 2 inimigos próximos","Arcs to 2 nearby enemies"],"effects":{"chain":2}},
+ {"id":"ice","icon":"❄️","color":"#8fe9ff","name":["Gelo","Ice"],"text":["Lentidão e chance de congelar","Slows and may freeze"],"effects":{"slow":0.35,"freeze":0.08}},
+ {"id":"poison","icon":"☠️","color":"#7ddc3d","name":["Veneno","Poison"],"text":["Corrosão: dano contínuo e menos resistência","Corrosion: damage over time, less resistance"],"effects":{"poison":3,"vulnerable":0.15}},
+ {"id":"shadow","icon":"🌑","color":"#a45cff","name":["Sombrio","Shadow"],"text":["Corrupção: inimigo bate menos e sofre mais","Corruption: enemies hit less and take more"],"effects":{"weaken":0.3,"vulnerable":0.1}}
+]}

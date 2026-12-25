@@ -1,0 +1,16 @@
+[
+{"id":"bolas","type":"collect","icon":"⚽","time":50,"goal":10,"name":["Saco de bolas","Ball bag"],"text":["Recolha as bolas","Pick up the balls"]},
+{"id":"trofeus","type":"collect","icon":"🏆","time":45,"goal":6,"name":["Coleta de troféus","Trophy hunt"],"text":["Recolha os troféus","Collect the trophies"]},
+{"id":"dominio","type":"zone","icon":"⭕","time":50,"goal":20,"radius":150,"name":["Domínio da bola","Ball control"],"text":["Fique dentro do círculo","Stay inside the circle"]},
+{"id":"portal","type":"zone","icon":"🌀","time":35,"goal":12,"radius":95,"name":["Portal instável","Unstable portal"],"text":["Feche o portal ficando nele","Stand in it to close it"]},
+{"id":"sacrificio","chest":true,"type":"zoneKill","icon":"💀","time":50,"goal":12,"radius":230,"name":["Área de sacrifício","Kill zone"],"text":["Derrote inimigos no círculo","Defeat enemies in the circle"]},
+{"id":"finalizacao","type":"kills","icon":"🥅","time":40,"goal":30,"name":["Finalização","Finishing"],"text":["Derrote inimigos","Defeat enemies"]},
+{"id":"baliza","type":"gates","icon":"🔶","time":35,"goal":8,"name":["Baliza","Slalom"],"text":["Passe pelos cones","Run through the cones"]},
+{"id":"sobrevivencia","chest":true,"type":"survive","icon":"⏳","time":20,"goal":20,"name":["Sem levar dano","Untouchable"],"text":["Não perca nenhum pouco de vida","Do not take any damage"]},
+{"id":"arbitro","chest":true,"type":"targets","icon":"🟨","time":75,"goal":1,"enemy":"alvo_juiz","name":["Caça ao árbitro","Referee hunt"],"text":["Derrote o árbitro","Beat the referee"]},
+{"id":"dourada","type":"targets","icon":"🌟","time":60,"goal":1,"enemy":"bola_dourada","name":["Bola dourada","Golden ball"],"text":["Alcance a bola que foge","Catch the runaway ball"]},
+{"id":"mascote","type":"targets","icon":"🐾","time":75,"goal":1,"enemy":"alvo_mascote","name":["Caça ao mascote","Mascot chase"],"text":["Derrote o mascote fujão","Beat the fleeing mascot"]},
+{"id":"estatuas","chest":true,"type":"targets","icon":"🗿","time":70,"goal":4,"enemy":"estatua","name":["Estátuas","Statues"],"text":["Destrua as estátuas","Destroy the statues"]},
+{"id":"defesa","chest":true,"type":"defend","icon":"🧤","time":30,"goal":8,"radius":110,"name":["Defesa do gol","Guard the goal"],"text":["Não deixe 8 invadirem","Keep 8 from getting in"]},
+{"id":"gol","type":"goals","icon":"🎯","time":60,"goal":3,"radius":90,"ball":true,"name":["Chute ao gol","Shoot on goal"],"text":["Acerte bolas no alvo","Hit the target with balls"]}
+]

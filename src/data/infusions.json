@@ -1,0 +1,17 @@
+[
+{"id":"wildfire","of":["fire","fire"],"name":"Wildfire","text":["Queimadura intensa","Intense burn"],"effects":{"burn":12}},
+{"id":"thunder","of":["electric","electric"],"name":"Thunder","text":["Descarga em 4 inimigos","Arcs to 4 enemies"],"effects":{"chain":4}},
+{"id":"corrosion","of":["poison","poison"],"name":"Corrosion","text":["Corrosão intensa","Intense corrosion"],"effects":{"poison":7,"vulnerable":0.3}},
+{"id":"frost","of":["ice","ice"],"name":"Frost","text":["Congela com frequência","Freezes often"],"effects":{"slow":0.55,"freeze":0.2}},
+{"id":"void","of":["shadow","shadow"],"name":"Void","text":["Corrupção intensa","Intense corruption"],"effects":{"weaken":0.5,"vulnerable":0.25}},
+{"id":"plasma","of":["fire","electric"],"name":"Plasma","text":["Queimadura e descargas","Burn and arcs"],"effects":{"burn":6,"chain":3}},
+{"id":"brimstone","of":["fire","poison"],"name":"Brimstone","text":["Explosões e corrosão","Explosions and corrosion"],"effects":{"explode":0.25,"poison":4,"vulnerable":0.15}},
+{"id":"frostbite","of":["fire","ice"],"name":"Frostbite","text":["Queimadura e lentidão","Burn and slow"],"effects":{"burn":6,"slow":0.4}},
+{"id":"hellfire","of":["fire","shadow"],"name":"Hellfire","text":["Queimadura e corrupção","Burn and corruption"],"effects":{"burn":8,"weaken":0.35}},
+{"id":"flux","of":["electric","poison"],"name":"Flux","text":["Descargas que envenenam","Poisoning arcs"],"effects":{"chain":3,"poison":4}},
+{"id":"glint","of":["electric","ice"],"name":"Glint","text":["Descargas e lentidão","Arcs and slow"],"effects":{"chain":3,"slow":0.4}},
+{"id":"shadowbolt","of":["electric","shadow"],"name":"Shadowbolt","text":["Descargas e corrupção","Arcs and corruption"],"effects":{"chain":3,"weaken":0.35}},
+{"id":"miasma","of":["poison","ice"],"name":"Miasma","text":["Corrosão e lentidão","Corrosion and slow"],"effects":{"poison":5,"slow":0.4}},
+{"id":"blight","of":["poison","shadow"],"name":"Blight","text":["Corrupção e corrosão","Corruption and corrosion"],"effects":{"poison":5,"weaken":0.35,"vulnerable":0.15}},
+{"id":"wither","of":["ice","shadow"],"name":"Wither","text":["Corrupção e lentidão","Corruption and slow"],"effects":{"weaken":0.4,"slow":0.45}}
+]

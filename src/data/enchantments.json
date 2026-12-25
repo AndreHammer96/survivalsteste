@@ -1,0 +1,22 @@
+[
+{"id":"damage","icon":"💥","name":["Potência do chute","Kick power"],"text":["+{v}% de dano","+{v}% damage"],"stat":"damage","mode":"mult","per":0.05,"cost":40},
+{"id":"magnet","icon":"🧲","name":["Magnetismo","Magnetism"],"text":["+{v}% de coleta","+{v}% pickup"],"stat":"pickup","mode":"mult","per":0.15,"cost":25},
+{"id":"recovery","icon":"⛑️","name":["Recuperação rápida","Fast recovery"],"text":["-{v}s para ressurgir","-{v}s respawn"],"stat":"respawn","mode":"add","per":-0.25,"cost":20,"raw":true},
+{"id":"hp","icon":"❤️","name":["Resistência","Stamina"],"text":["+{v} de HP","+{v} HP"],"stat":"hp","mode":"add","per":10,"cost":30,"raw":true},
+{"id":"critDamage","icon":"🔥","name":["Dano crítico","Critical damage"],"text":["+{v}% de dano crítico","+{v}% crit damage"],"stat":"critDamage","mode":"add","per":0.1,"cost":35},
+{"id":"xp","icon":"📋","name":["Experiência","Experience"],"text":["+{v}% de XP","+{v}% XP"],"stat":"xpGain","mode":"add","per":0.06,"cost":45},
+{"id":"medic","icon":"🩺","name":["Departamento médico","Medical team"],"text":["+{v}% de chance de coração","+{v}% heart chance"],"stat":"heartChance","mode":"add","per":0.002,"cost":30},
+{"id":"armor","icon":"🛡️","name":["Armadura","Armor"],"text":["-{v}% de dano sofrido","-{v}% damage taken"],"stat":"reduce","mode":"add","per":0.03,"cost":45},
+{"id":"technique","icon":"⏱️","name":["Técnica","Technique"],"text":["-{v}% de recarga","-{v}% cooldown"],"stat":"cooldown","mode":"cooldown","per":0.03,"cost":50},
+{"id":"sponsor","icon":"💰","name":["Patrocínio","Sponsorship"],"text":["+{v}% de moedas","+{v}% coins"],"stat":"coinBonus","mode":"add","per":0.1,"cost":40},
+{"id":"revive","icon":"✨","name":["Ressurreição","Revival"],"text":["+{v} vida(s)","+{v} life(s)"],"stat":"lives","mode":"add","per":1,"cost":100,"raw":true},
+{"id":"regen","icon":"💧","name":["Regeneração","Regeneration"],"text":["+{v} HP/s","+{v} HP/s"],"stat":"regen","mode":"add","per":0.25,"cost":45,"raw":true},
+{"id":"size","icon":"⭕","name":["Tamanho","Size"],"text":["+{v}% de área","+{v}% area"],"stat":"area","mode":"add","per":0.05,"cost":40},
+{"id":"reroll","icon":"🔁","name":["Reescolha","Reroll"],"text":["{v} troca(s) de cartas","{v} reroll(s)"],"stat":"rerolls","mode":"add","per":1,"cost":40,"raw":true},
+{"id":"luck","icon":"🍀","name":["Sorte","Luck"],"text":["+{v}% de sorte","+{v}% luck"],"stat":"luck","mode":"add","per":0.1,"cost":40},
+{"id":"speed","icon":"🏃","name":["Velocidade","Speed"],"text":["+{v}% de velocidade","+{v}% speed"],"stat":"speed","mode":"mult","per":0.03,"cost":35},
+{"id":"precision","icon":"🎯","name":["Precisão","Precision"],"text":["+{v}% de crítico","+{v}% crit chance"],"stat":"crit","mode":"add","per":0.03,"cost":45},
+{"id":"ban","icon":"🚫","name":["Bloqueio","Block"],"text":["{v} opção(ões) removível(eis)","{v} option ban(s)"],"stat":"bans","mode":"add","per":1,"cost":35,"raw":true},
+{"id":"reserve","icon":"📌","name":["Reserva","Reserve"],"text":["{v} carta(s) guardável(eis)","{v} card hold(s)"],"stat":"reserves","mode":"add","per":1,"cost":35,"raw":true},
+{"id":"dodge","icon":"🤸","name":["Esquiva","Dodge"],"text":["+{v}% de esquiva","+{v}% dodge"],"stat":"dodge","mode":"add","per":0.03,"cost":45}
+]

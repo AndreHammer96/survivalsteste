@@ -1,0 +1,14 @@
+[
+{"id":"gol1","cat":"spells","icon":"🥅","stat":"goals","target":1,"reward":{"coins":30},"name":["Primeiro gol","First goal"],"text":["Acerte uma bola dentro do gol","Put a ball in the net"]},
+{"id":"artilheiro","cat":"spells","icon":"⚽","stat":"kills","target":100,"reward":{"coins":60},"name":["Artilheiro","Top scorer"],"text":["Derrote 100 inimigos","Defeat 100 enemies"]},
+{"id":"precisao","cat":"spells","icon":"🎯","stat":"hits","target":500,"requires":["artilheiro"],"reward":{"coins":150},"name":["Precisão absoluta","Sharpshooter"],"text":["Acerte 500 golpes","Land 500 hits"]},
+{"id":"sobrevivente","cat":"wizards","icon":"⏳","stat":"time","target":600,"reward":{"character":"zagueiro"},"name":["Sobrevivente","Survivor"],"text":["Sobreviva 10 minutos","Survive 10 minutes"]},
+{"id":"colecionador","cat":"outfits","icon":"💰","stat":"coins","target":1000,"reward":{"skin":"ouro"},"name":["Colecionador","Collector"],"text":["Ganhe 1.000 moedas","Earn 1,000 coins"]},
+{"id":"elemental","cat":"spells","icon":"🌈","stat":"elements","target":5,"reward":{"coins":200},"name":["Mestre elemental","Elemental master"],"text":["Use os 5 elementos","Use all 5 elements"]},
+{"id":"imparavel","cat":"mission","icon":"👊","stat":"bosses","target":5,"reward":{"difficulty":"lenda"},"name":["Imparável","Unstoppable"],"text":["Derrote 5 chefões","Beat 5 bosses"]},
+{"id":"campeao","cat":"mission","icon":"🏆","stat":"wins","target":1,"reward":{"coins":100},"name":["Campeão","Champion"],"text":["Vença um mapa","Win a map"]},
+{"id":"pergaminho","cat":"scrolls","icon":"📜","stat":"scrolls","target":10,"reward":{"skin":"retro"},"name":["Estudioso","Scholar"],"text":["Pegue 10 Scrolls","Take 10 Scrolls"]},
+{"id":"ascensao","cat":"ascension","icon":"⭐","stat":"level","target":20,"reward":{"coins":120},"name":["Craque em formação","Rising star"],"text":["Chegue ao nível 20 numa partida","Reach level 20 in a match"]},
+{"id":"tarefas","cat":"misc","icon":"✅","stat":"objectives","target":10,"reward":{"coins":150},"name":["Missão dada","Task force"],"text":["Conclua 10 objetivos","Complete 10 objectives"]},
+{"id":"lenda","cat":"misc","icon":"👑","stat":"main","target":7,"reward":{"title":["Lenda do Futebol","Football Legend"]},"name":["Lenda do futebol","Football legend"],"text":["Conclua 7 quests","Complete 7 quests"]}
+]

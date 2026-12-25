@@ -1,0 +1,32 @@
+{
+ "rarities": [
+  {"id":"common","name":["Comum","Common"],"color":"#c9d1d9","weight":60,"bonus":0.10},
+  {"id":"rare","name":["Raro","Rare"],"color":"#3fa9ff","weight":27,"bonus":0.15},
+  {"id":"epic","name":["Épico","Epic"],"color":"#b45cff","weight":10,"bonus":0.25},
+  {"id":"legendary","name":["Lendário","Legendary"],"color":"#ffb300","weight":3,"bonus":0.35}
+ ],
+ "general": [
+  {"id":"hp","icon":"❤️","stat":"hp","max":6,"values":[10,20,30,50],"name":["Preparo físico","Fitness"],"text":["+{v} de HP máximo","+{v} max HP"]},
+  {"id":"regen","icon":"💧","stat":"regen","max":5,"values":[0.33,1,2,4],"name":["Água no banco","Water break"],"text":["+{v} HP por segundo","+{v} HP per second"]},
+  {"id":"armor","icon":"🛡️","stat":"reduce","max":5,"values":[0.04,0.06,0.09,0.12],"percent":true,"name":["Caneleira","Shin guards"],"text":["{v}% menos dano sofrido","{v}% less damage taken"]},
+  {"id":"dodge","icon":"🤸","stat":"dodge","max":5,"values":[0.04,0.06,0.09,0.12],"percent":true,"name":["Jogo de cintura","Fancy footwork"],"text":["+{v}% de esquiva","+{v}% dodge"]},
+  {"id":"speed","icon":"🏃","stat":"speed","max":5,"scale":0.5,"name":["Pernas rápidas","Quick legs"],"text":["+{v}% de velocidade","+{v}% speed"]},
+  {"id":"damage","icon":"💥","stat":"damage","max":8,"scale":1.5,"name":["Raça","Grit"],"text":["+{v}% de dano","+{v}% damage"]},
+  {"id":"area","icon":"⭕","stat":"area","max":5,"scale":1,"add":true,"name":["Envergadura","Wingspan"],"text":["+{v}% de área dos poderes","+{v}% skill area"]},
+  {"id":"haste","icon":"⏱️","stat":"cooldown","max":5,"scale":0.5,"name":["Reflexo","Reflexes"],"text":["{v}% menos recarga","{v}% less cooldown"]},
+  {"id":"crit","icon":"🎯","stat":"crit","max":6,"values":[0.05,0.08,0.12,0.18],"percent":true,"name":["Faro de gol","Goal instinct"],"text":["+{v}% de chance de crítico","+{v}% critical chance"]},
+  {"id":"critDamage","icon":"🔥","stat":"critDamage","max":5,"scale":1.5,"add":true,"name":["Chute no ângulo","Top corner"],"text":["+{v}% de dano crítico","+{v}% critical damage"]},
+  {"id":"magnet","icon":"🧲","stat":"pickup","max":5,"scale":2,"name":["Ímã de XP","XP magnet"],"text":["+{v}% de área de coleta","+{v}% pickup area"]},
+  {"id":"wisdom","icon":"📋","stat":"xpGain","max":5,"scale":1,"add":true,"name":["Prancheta","Game plan"],"text":["+{v}% de XP recebida","+{v}% XP gained"]},
+  {"id":"fortune","icon":"🍀","stat":"luck","max":5,"scale":2,"add":true,"name":["Pé de coelho","Lucky foot"],"text":["+{v}% de sorte nas raridades","+{v}% rarity luck"]}
+ ],
+ "spell": [
+  {"id":"damage","max":5,"scale":1.5,"name":["Potência","Power"],"text":["+{v}% de dano","+{v}% damage"]},
+  {"id":"cooldown","max":4,"scale":1,"name":["Frequência","Frequency"],"text":["{v}% menos recarga","{v}% less cooldown"]},
+  {"id":"size","max":4,"scale":1,"kinds":["area","spin","bomb","trap","orbit"],"name":["Tamanho","Size"],"text":["+{v}% de área","+{v}% area"]},
+  {"id":"range","max":4,"scale":1,"kinds":["aimed","radial","bomb","boomerang"],"name":["Alcance","Range"],"text":["+{v}% de alcance","+{v}% range"]},
+  {"id":"speed","max":3,"scale":1.5,"kinds":["aimed","radial","bomb","boomerang"],"name":["Velocidade da bola","Ball speed"],"text":["+{v}% de velocidade","+{v}% speed"]},
+  {"id":"duration","max":4,"scale":1.5,"kinds":["spin","shield","dash","orbit","summon","trap"],"name":["Duração","Duration"],"text":["+{v}% de duração","+{v}% duration"]},
+  {"id":"count","max":3,"values":[1,1,2,3],"kinds":["aimed","radial","bomb","boomerang","orbit"],"name":["Mais bolas","More balls"],"text":["+{v} bola(s)","+{v} ball(s)"]}
+ ]
+}

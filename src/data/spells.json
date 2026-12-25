@@ -1,0 +1,168 @@
+{
+ "chute": {
+  "name": "Chute potente",
+  "text": "Bola forte; atravessa a partir do nível 3",
+  "kind": "aimed",
+  "cooldown": 1.1,
+  "damage": 22,
+  "range": 480,
+  "icon": "⚽"
+ },
+ "chuva": {
+  "name": "Chuva de bolas",
+  "text": "Bolas em várias direções",
+  "kind": "radial",
+  "cooldown": 4,
+  "damage": 12,
+  "range": 320,
+  "count": 6,
+  "icon": "🌧️"
+ },
+ "corpo": {
+  "name": "Jogo de corpo",
+  "text": "Empurra; atordoa a partir do nível 4",
+  "kind": "area",
+  "cooldown": 1.6,
+  "damage": 22,
+  "radius": 105,
+  "push": 800,
+  "stun": 1,
+  "stunFrom": 4,
+  "icon": "💥"
+ },
+ "carrinho": {
+  "name": "Carrinho",
+  "text": "Espaço ou botão: desliza sem sofrer dano",
+  "kind": "dash",
+  "cooldown": 4,
+  "damage": 30,
+  "duration": 0.3,
+  "icon": "👟"
+ },
+ "bicicleta": {
+  "name": "Bicicleta",
+  "text": "Grande impacto circular",
+  "kind": "area",
+  "cooldown": 7,
+  "damage": 45,
+  "radius": 150,
+  "push": 500,
+  "icon": "🚲"
+ },
+ "drible": {
+  "name": "Drible maluco",
+  "text": "Gira causando dano contínuo",
+  "kind": "spin",
+  "cooldown": 2.8,
+  "damage": 11,
+  "radius": 95,
+  "duration": 1.5,
+  "icon": "🌀"
+ },
+ "defesa": {
+  "name": "Defesa do goleiro",
+  "text": "Escudo que rebate objetos",
+  "kind": "shield",
+  "cooldown": 12,
+  "damage": 20,
+  "duration": 2.5,
+  "icon": "🧤"
+ },
+ "bomba": {
+  "name": "Bomba de bola",
+  "text": "Bola que explode",
+  "kind": "bomb",
+  "cooldown": 2.2,
+  "damage": 28,
+  "range": 300,
+  "radius": 90,
+  "icon": "💣"
+ },
+ "reposicao": {
+  "name": "Reposição do goleiro",
+  "text": "Arremesso longo que atravessa inimigos",
+  "kind": "aimed",
+  "cooldown": 1.3,
+  "damage": 20,
+  "range": 520,
+  "signature": true,
+  "icon": "🥅"
+ },
+ "tempestade": {
+  "name": "Tempestade de bolas",
+  "text": "Combinação: rajada que atravessa tudo",
+  "kind": "radial",
+  "cooldown": 4,
+  "damage": 28,
+  "range": 450,
+  "count": 14,
+  "requires": {
+   "chute": 5,
+   "chuva": 5
+  },
+  "replaces": "chuva",
+  "icon": "⛈️"
+ },
+ "bumerangue": {
+  "name": "Bola bumerangue",
+  "text": "Vai e volta atravessando",
+  "kind": "boomerang",
+  "icon": "🪃",
+  "cooldown": 2,
+  "damage": 18,
+  "range": 330
+ },
+ "giratorio": {
+  "name": "Chute giratório",
+  "text": "Bolas em órbita",
+  "kind": "orbit",
+  "icon": "🔄",
+  "cooldown": 6,
+  "damage": 10,
+  "radius": 75,
+  "duration": 4,
+  "count": 2
+ },
+ "fantasma": {
+  "name": "Bola fantasma",
+  "text": "Atravessa vários inimigos",
+  "kind": "aimed",
+  "icon": "👻",
+  "cooldown": 2.2,
+  "damage": 20,
+  "range": 600,
+  "pierce": 99,
+  "quest": "gol1"
+ },
+ "garras": {
+  "name": "Garras do artilheiro",
+  "text": "Cortes rápidos ao redor",
+  "kind": "area",
+  "icon": "🐾",
+  "cooldown": 1.2,
+  "damage": 13,
+  "radius": 80,
+  "push": 150
+ },
+ "magnetica": {
+  "name": "Armadilha magnética",
+  "text": "Atrai e fere inimigos",
+  "kind": "trap",
+  "icon": "🕳️",
+  "cooldown": 7,
+  "damage": 8,
+  "radius": 130,
+  "duration": 3,
+  "range": 450
+ },
+ "mascote": {
+  "name": "Mascote da sorte",
+  "text": "Um mascote ataca por você",
+  "kind": "summon",
+  "icon": "🐶",
+  "cooldown": 9,
+  "damage": 14,
+  "duration": 6,
+  "quest": "artilheiro"
+ }
+}
